@@ -1,6 +1,4 @@
-## The Games
-
-### Original Editions
+## Original Editions
 
 * [Zork I: The Great Underground Empire](https://the-infocom-files.github.io/zork1/)
 * [Zork II: The Wizard of Frobozz](https://the-infocom-files.github.io/zork2/)
@@ -38,7 +36,7 @@
 * [Journey](https://the-infocom-files.github.io/journey/)
 * [Arthur](https://the-infocom-files.github.io/arthur/)
 
-### Solid Gold Editions
+## Solid Gold Editions
 
 * [Hitchhiker's Guide](https://the-infocom-files.github.io/hitchhiker-invclues/)
 * [Leather Goddesses of Phobos](https://the-infocom-files.github.io/leathergoddesses-invclues/)
@@ -46,14 +44,14 @@
 * [Wishbringer](https://the-infocom-files.github.io/wishbringer-invclues/)
 * [Zork I](https://the-infocom-files.github.io/zork1-invclues/)
 
-### Demos and Samplers
+## Demos and Samplers
 
 * [Zork Demo]()
 * [The Four-In-One Infocom Sampler (version I)]()
 * [The Four-In-One Infocom Sampler (version II)]()
 * [Mini-Zork I]()
 
-### Unreleased Works
+## Unreleased Works
 
 * [The Abyss]()
 * [Checkpoint]()
