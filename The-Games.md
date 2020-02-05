@@ -1,8 +1,8 @@
 ## Original Editions
 
-* [Zork I: The Great Underground Empire](https://the-infocom-files.github.io/zork1/)
-* [Zork II: The Wizard of Frobozz](https://the-infocom-files.github.io/zork2/)
-* [Deadline](https://the-infocom-files.github.io/deadline/)
+* [Zork I: The Great Underground Empire](https://github.com/the-infocom-files/zork1/)
+* [Zork II: The Wizard of Frobozz](https://github.com/the-infocom-files/zork2/)
+* [Deadline](https://github.com/the-infocom-files/deadline/)
 * [Zork III: The Dungeon Master](https://github.com/the-infocom-files/zork3/)
 * [Starcross](https://the-infocom-files.github.io/starcross/)
 * [Suspended](https://the-infocom-files.github.io/suspended/)
