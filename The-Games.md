@@ -3,7 +3,7 @@
 * [Zork I: The Great Underground Empire](https://the-infocom-files.github.io/zork1/)
 * [Zork II: The Wizard of Frobozz](https://the-infocom-files.github.io/zork2/)
 * [Deadline](https://the-infocom-files.github.io/deadline/)
-* [Zork III: The Dungeon Master](https://the-infocom-files.github.io/zork3/)
+* [Zork III: The Dungeon Master](https://github.com/the-infocom-files/zork3/blob/develop/docs/README.md)
 * [Starcross](https://the-infocom-files.github.io/starcross/)
 * [Suspended](https://the-infocom-files.github.io/suspended/)
 * [The Witness](https://the-infocom-files.github.io/witness/)
